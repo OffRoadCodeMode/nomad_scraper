@@ -157,7 +157,10 @@ Content-Type: application/json
   "external_job_id": "job-123",
   "urls": ["https://example.com", "https://example.org"],
   "batchNumber": 1,
-  "sortKey": "metadata.searchType+batchNumber",
+  "sortKey": {
+        "name": "scrape_type_batch_number",
+        "value": "metaData.searchType+batchNumber"
+  },
   "enableBM25Filter": true,
   "filterKeywordsPath": "metadata.keywords",
   "metadata": {
@@ -293,7 +296,10 @@ After deployment, you can test the scraper by sending messages to the SQS queue:
        "external_job_id": "test-job-123",
        "urls": ["https://example.com", "https://httpbin.org/html"],
        "batchNumber": 1,
-       "sortKey": "metadata.searchType+batchNumber",
+       "sortKey": {
+        "name": "scrape_type_batch_number",
+        "value": "metaData.searchType+batchNumber"
+       },
        "enableBM25Filter": true,
        "filterKeywordsPath": "metadata.keywords",
        "metadata": {
