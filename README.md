@@ -1,6 +1,6 @@
 # Nomad Scraper
 
-A sophisticated domain-driven web scraping application built with Domain-Driven Design (DDD) principles, featuring a command/event architecture with pluggable scraper and storage implementations. Comes ready packed with cloud native setup via AWS CDK.
+A domain-driven web scraping application built with Domain-Driven Design (DDD) principles, featuring a command/event architecture with pluggable scraper and storage implementations. Comes ready packed with cloud native setup via AWS CDK.
 
 ## Overview
 
